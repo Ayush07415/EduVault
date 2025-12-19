@@ -1,4 +1,4 @@
-package com.userdashboard.personalinfo.controller;
+git package com.userdashboard.personalinfo.controller;
 
 import com.userdashboard.personalinfo.entity.UserPersonalInfo;
 import com.userdashboard.personalinfo.service.UserPersonalInfoService;
