@@ -115,6 +115,12 @@ Personal Info Dashborad
 ![i6](https://github.com/user-attachments/assets/bec066f8-5a4a-42ab-aef6-f2e96b225510)
 ![i7](https://github.com/user-attachments/assets/e28e5ebf-b97f-4b9b-b523-a80b00e3200a)
 ![i8](https://github.com/user-attachments/assets/b24e9aed-e765-4c13-973d-1a8a105351d0)
+📸 AI chatbot:
+
+
+![i10](https://github.com/user-attachments/assets/16640022-9a2c-4081-9307-afe4019cc50e)
+
+
 
 🌍 Multilingual Support:
 
