@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USER DASHBOARD</title>
+    <link rel="icon" type="image/x-icon" href="/image.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo"></div>
+        <div class="menu">
+            <li class="active" id="dashboard">
+                <a href="#"  >
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <span>DASHBOARD</span>
+                </a>
+            </li>
+            
+            <a href="">
+                <li class="active2" id="chatdash">
+                <a href="Chatbot_UI/index.html" >
+                    <i class="fa-brands fa-bots"></i>
+                    <span>AI ASSISSTANT</span>
+                </a>
+            </li>
+            </a>
+            
+            <li class="logout">
+                <a href="/index.html" >
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+            </li>
+            
+        </div>
+    </div>
+    <div class="user-details" id="dashboard_content">
+        <div class="greet-user">
+            <h4>WELCOME USERddfgdf !</h4>
+            <img src="image.png" alt="profile-photo" >
+        </div>
+        <div class="user-info">
+            <h4>YOUR PROFILE</h4>
+            <div class="details">
+                <ul>
+                    <li>FIRST NAME</li>
+                    <li><input  id="firstnameinput" class="inputvalue" type="text" value="e.g. Bobby " required pattern="[A-Za-z]{1,}"><h3 id="firstnameprev" ></h3></li>
+                    <li><i id="fn1" class="fa-solid fa-pencil"></i></li>
+                </ul>
+            </div>
+             <div class="details">
+                <ul>
+                    <li>MIDDLE NAME</li>
+                    <li><input  id="middlenameinput" class="inputvalue" type="text" value="e.g. kumar" ><h3 id="middlenameprev" ></h3></li>
+                    <li><i id="fn2" class="fa-solid fa-pencil"></i></li>
+                </ul>
+            </div>
+             <div class="details">
+                <ul>
+                    <li>LAST NAME</li>
+                    <li><input  id="lastnameinput" class="inputvalue" type="text" value="e.g. Bobby deol" ><h3 id="lastnameprev" ></h3></li>
+                    <li><i id="fn3" class="fa-solid fa-pencil"></i></li>
+                </ul>
+            </div>
+            
+             <div class="details">
+                <ul>
+                    <li>institute Type</li>
+                    <li>
+                        <select  id="typenameinput" class="inputvalue" required>
+                             <option value="" disabled selected>Select an option</option>
+                             <option value="higher_secondary">Higher Secondary</option>
+                             <option value="Undergraduate">Undergraduate</option>
+                         </select>
+                      <h3 id="typenameprev" ></h3></li>
+                    <li><i id="fn5" class="fa-solid fa-pencil"></i></li>
+                </ul>
+            </div>
+             <div class="details">
+                <ul>
+                    <li>Institute Name</li>
+                    <li><input  id="institutenameinput" class="inputvalue" type="text" value="e.g. Bobby deol" ><h3 id="institutenameprev" ></h3></li>
+                    <li><i id="fn4" class="fa-solid fa-pencil"></i></li>
+                </ul>
+            </div>
+             <div class="details">
+                <ul>
+                    <li>CASTE</li>
+                    <li>
+                        <select  id="castenameinput" class="inputvalue" required>
+                             <option value="" disabled selected>Select an option</option>
+                             <option value="general">GENERAL</option>
+                             <option value="obc">OBC</option>
+                             <option value="sc_st">SC/ST</option>
+                         </select><h3 id="castenameprev" ></h3></li>
+                    <li><i id="fn6" class="fa-solid fa-pencil"></i></li>
+                </ul>
+            </div>
+             <div class="details">
+                <ul>
+                    <li>STREAM OF STUDY</li>
+                    <li>
+                        <select  id="domainnameinput" class="inputvalue" required>
+                             <option value="" disabled selected>Select an option</option>
+                             <option value="science">SCIENCE</option>
+                             <option value="ars">HUMANITIES</option>
+                             <option value="b_tech">B.TECH</option>
+                         </select><h3 id="domainnameprev" ></h3>
+                    <li><i id="fn7" class="fa-solid fa-pencil"></i></li>
+                </ul>
+            </div>
+             <div class="details">
+                <ul>
+                    <li>GENDER</li>
+                    <li>
+                         <select  id="sexnameinput" class="inputvalue" required>
+                             <option value="" disabled selected>Select an option</option>
+                             <option value="science">MALE</option>
+                             <option value="ars">FEMALE</option>
+                             
+                         </select><h3 id="sexnameprev" ></h3></li>
+                    <li><i id="fn8" class="fa-solid fa-pencil"></i></li>
+                </ul>
+            </div>
+             <div class="details">
+                <ul>
+                    <li>AGE</li>
+                    <li><input  id="agenameinput" class="inputvalue" type="text" value="e.g. Bobby deol" ><h3 id="agenameprev" ></h3></li>
+                    <li><i id="fn9" class="fa-solid fa-pencil"></i></li>
+                </ul>
+            </div>
+             <div class="details">
+                <ul>
+                    <li>APPROX INCOME</li>
+                    <li><input  id="incomenameinput" class="inputvalue" type="text" value="e.g. Bobby deol" ><h3 id="incomenameprev" ></h3></li>
+                    <li><i id="fn10" class="fa-solid fa-pencil"></i></li>
+                </ul>
+            </div>
+             <div class="details">
+                <ul>
+                    <li>PASSOUT YEAR</li>
+                    <li><input  id="passnameinput" class="inputvalue" type="text" value="e.g. Bobby deol" ><h3 id="passnameprev" ></h3></li>
+                    <li><i id="fn11" class="fa-solid fa-pencil"></i></li>
+                </ul>
+            </div>
+             
+            
+        </div>
+
+    </div>
+    
+ 
+        
+    
+</body>
+<script src="script.js"></script>
+</html>

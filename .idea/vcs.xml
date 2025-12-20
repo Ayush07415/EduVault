@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/DASHBOARD/Chatbot_UI" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Pyq" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/WBJEE-analysis-frontend" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/svmcm-criteria" vcs="Git" />
+  </component>
+</project>
